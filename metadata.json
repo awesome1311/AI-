@@ -1,0 +1,5 @@
+{
+  "name": "AI Surveillance Structure AnalyzerAI监控结构分析器",
+  "description": "A professional tool for structured analysis of surveillance footage using Gemini Vision, focusing on core actions and categorical classification.",
+  "requestFramePermissions": []
+}
